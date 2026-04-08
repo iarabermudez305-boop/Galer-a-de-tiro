@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+  }
+  
+  #pantalla {
+    width: 100vw;
+    height: 100vh;
+    background-color: #222;
+    cursor: crosshair;
+    position: relative;
+  }
+  
+  #hud {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    color: white;
+    z-index: 10;
+    background: rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 10px;
+  }
+  
+  #objetivo {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-image: url("../img/objetivo.png");
+    background-size: cover;
+    cursor: pointer;
+  }
